@@ -4,6 +4,7 @@ import Footer from "./components/layout/Footer.tsx";
 import Hero from "./components/layout/Hero.tsx";
 import Projects from "./sections/Projects.tsx";
 import Skills from './sections/Skills'
+import EngineeringPractices from "./sections/EngineeringPractices.tsx";
 
 function App() {
 
@@ -20,6 +21,7 @@ function App() {
         <Hero />
         <Projects />
         <Skills />
+        <EngineeringPractices />
       </main>
       <Footer />
     </>

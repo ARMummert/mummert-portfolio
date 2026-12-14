@@ -1,0 +1,42 @@
+/* Engineering Practices Section */
+
+.practices {
+    width: 100%;
+    padding: var(--section-padding) 0;
+
+    background-color: var(--bg-primary);
+}
+
+/* Layout Container */
+
+.container {
+    width: 100%;
+    max-width: var(--container-max-width);
+
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+/* Engineering Practices Grid */
+
+.practiceGrid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+
+    gap: var(--spacing-xl);
+    align-items: stretch;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .practices {
+        padding: var(--spacing-3xl) 0;
+    }
+
+    .practiceGrid {
+        gap: var(--spacing-lg);
+    }
+}
