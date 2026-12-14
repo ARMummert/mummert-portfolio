@@ -3,7 +3,6 @@ import { render, screen, within } from '@testing-library/react'
 
 import About from '../../../src/sections/About'
 import { about } from '../../../src/data/about'
-import App from "../../../src/App";
 
 describe('About', () => {
     it('renders the about me section', () => {
