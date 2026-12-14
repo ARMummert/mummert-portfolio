@@ -8,6 +8,7 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  base: '/mummert-portfolio/',
   test: {
     environment: 'jsdom',
     setupFiles: ['./tests/setup.ts'],
