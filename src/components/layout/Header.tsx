@@ -12,8 +12,9 @@ export default function Header() {
             >
                 AM<span>.</span>
             </a>
-
-            <Navigation />
+            <nav aria-label="Primary navigation">
+                <Navigation />
+            </nav>
         </div>
     </header>
   )

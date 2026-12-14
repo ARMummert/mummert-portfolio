@@ -1,0 +1,181 @@
+/* About Section */
+
+.about {
+    width: 100%;
+    padding: var(--section-padding) 0;
+
+    background-color: var(--bg-primary);
+}
+
+/* Layout Container */
+
+.container {
+    width: 100%;
+    max-width: var(--container-max-width);
+
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+/* About Content */
+
+.aboutContent {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2xl);
+}
+
+/* Biography */
+
+.biography {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+
+    max-width: 80ch;
+}
+
+.biography p {
+    color: var(--text-secondary);
+
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-relaxed);
+}
+
+.biography p:first-child {
+    color: var(--text-primary);
+
+    font-size: var(--font-size-xl);
+}
+
+/* Interests Grid */
+
+.interestsGrid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+
+    gap: var(--spacing-xl);
+    align-items: stretch;
+}
+
+/* Interest Card */
+
+.interestCard {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+
+    min-width: 0;
+
+    padding: var(--spacing-xl);
+
+    background-color: var(--bg-secondary);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+}
+
+/* Icon Container */
+
+.iconContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    background-color: var(--bg-tertiary);
+    color: var(--accent-secondary);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+/* Interest Heading */
+
+.interestTitle {
+    color: var(--text-primary);
+
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+}
+
+/* Interests List */
+
+.interestList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+/* Interest Item */
+
+.interestList li {
+    display: flex;
+    align-items: baseline;
+    gap: var(--spacing-sm);
+
+    color: var(--text-secondary);
+
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-normal);
+}
+
+/* Decorative List Marker */
+
+.interestList li::before {
+    content: '';
+
+    width: 6px;
+    height: 6px;
+
+    flex-shrink: 0;
+
+    background-color: var(--accent-secondary);
+    border-radius: var(--radius-full);
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .about {
+        padding: var(--spacing-3xl) 0;
+    }
+
+    .aboutContent {
+        gap: var(--spacing-xl);
+    }
+
+    .biography p {
+        font-size: var(--font-size-base);
+    }
+
+    .biography p:first-child {
+        font-size: var(--font-size-lg);
+    }
+
+    .interestsGrid {
+        gap: var(--spacing-lg);
+    }
+}
+
+@media (max-width: 480px) {
+    .interestCard {
+        padding: var(--spacing-lg);
+    }
+
+    .interestTitle {
+        font-size: var(--font-size-lg);
+    }
+}
