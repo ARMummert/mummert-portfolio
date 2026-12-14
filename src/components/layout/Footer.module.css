@@ -1,0 +1,20 @@
+.footer {
+    width: 100%;
+    background-color: var(--bg-primary);
+    border-top: 1px solid var(--border);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+
+    padding: var(--spacing-xl) var(--container-padding);
+
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    text-align: center;
+}

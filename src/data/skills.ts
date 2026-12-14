@@ -1,0 +1,148 @@
+import type { SkillCategory } from '../types/skill'
+
+export const skillCategories: SkillCategory[] = [
+    {
+        id: 'programming-languages',
+        title: 'Programming Languages',
+        skills: [
+            'Python',
+            'TypeScript',
+            'JavaScript',
+            'SQL',
+        ],
+    },
+    {
+        id: 'frontend-development',
+        title: 'Frontend Development',
+        skills: [
+            'React',
+            'React Native',
+            'Next.js',
+            'Expo',
+            'Vite',
+            'HTML5',
+            'CSS3',
+            'CSS Modules',
+        ],
+    },
+    {
+        id: 'backend-development',
+        title: 'Backend Development',
+        skills: [
+            'FastAPI',
+            'Django',
+            'Node.js',
+            'REST APIs',
+            'SQLAlchemy',
+            'Pydantic',
+            'Alembic',
+        ],
+    },
+    {
+        id: 'databases-caching',
+        title: 'Databases & Caching',
+        skills: [
+            'PostgreSQL',
+            'MySQL',
+            'MariaDB',
+            'TimescaleDB',
+            'Redis',
+        ],
+    },
+    {
+        id: 'messaging-streaming',
+        title: 'Messaging & Streaming',
+        skills: [
+            'NATS JetStream',
+            'RabbitMQ',
+            'Apache Flink',
+        ],
+    },
+    {
+        id: 'systems-infrastructure',
+        title: 'Systems & Infrastructure',
+        skills: [
+            'Linux',
+            'Windows Server',
+            'Active Directory',
+            'Group Policy',
+            'DNS',
+            'KVM',
+            'Docker',
+            'Docker Compose',
+        ],
+    },
+    {
+        id: 'artificial-intelligence',
+        title: 'Artificial Intelligence',
+        skills: [
+            'LangGraph',
+            'LangChain',
+            'AI Agents',
+            'Agentic AI',
+        ],
+    },
+    {
+        id: 'industrial-control-systems',
+        title: 'Industrial Control Systems',
+        skills: [
+            'OPC UA',
+            'Modbus',
+            'EtherNet/IP',
+            'Industrial IoT',
+            'Industrial Telemetry',
+        ],
+    },
+    {
+        id: 'testing',
+        title: 'Testing',
+        skills: [
+            'Test-Driven Development',
+            'Unit Testing',
+            'Integration Testing',
+            'pytest',
+            'Vitest',
+            'Jest',
+            'React Testing Library',
+        ],
+    },
+    {
+        id: 'architecture-design',
+        title: 'Architecture & Design',
+        skills: [
+            'Modular Monoliths',
+            'Layered Architecture',
+            'Event-Driven Architecture',
+            'Repository Pattern',
+            'Dependency Injection',
+            'SOLID Principles',
+            'Design Patterns',
+        ],
+    },
+    {
+        id: 'development-tools',
+        title: 'Development Tools',
+        skills: [
+            'Git',
+            'GitHub',
+            'PyCharm',
+            'VS Code',
+            'Poetry',
+            'uv',
+            'npm',
+            'Jupyter',
+        ],
+    },
+    {
+        id: 'documentation-modeling',
+        title: 'Documentation & Modeling',
+        skills: [
+            'MkDocs',
+            'Markdown',
+            'D2',
+            'C4 Model',
+            'Figma',
+            'Technical Documentation',
+        ],
+    },
+]
