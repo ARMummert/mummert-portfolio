@@ -83,4 +83,14 @@ describe('App', () => {
         expect(skillsSection).toBeInTheDocument()
         expect(skillsSection).toHaveAttribute('id', 'skills')
     })
+    it('renders the engineering practices section', () => {
+        render(<App />)
+
+        const practicesSection = screen.getByRole('region', {
+            name: 'Engineering Practices',
+        })
+
+        expect(practicesSection).toBeInTheDocument()
+        expect(practicesSection).toHaveAttribute('id', 'practices')
+    })
 })
