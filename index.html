@@ -1,11 +1,220 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mummert-portfolio</title>
-  </head>
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <title>Amy Mummert | Software &amp; Systems Engineer</title>
+
+        <meta
+                name="description"
+                content="Explore Amy Mummert's software engineering portfolio, featuring full-stack development,
+                system architecture, resilient systems, and industrial automation projects."
+        />
+        <meta name="author" content="Amy Mummert"/>
+
+        <meta name="robots" content="index, follow"/>
+
+        <meta name="theme-color" content="#111827"/>
+
+        <meta name="color-scheme" content="dark"/>
+
+        <link rel="canonical" href="https://armummert.github.io/mummert-portfolio/"/>
+
+        <meta
+                name="keywords"
+                content="software engineer, React, Python, FastAPI, software systems engineer, system architecture,
+                resilient systems, distributed systems"
+        />
+
+        <!-- Open Graph Meta Tags for Social Media Sharing -->
+        <meta property="og:type" content="website"/>
+        <meta property="og:site_name" content="Amy Mummert Portfolio"/>
+        <meta property="og:title" content="Amy Mummert | Software &amp; Systems Engineer"/>
+        <meta
+                property="og:description"
+                content="Building reliable software and resilient systems. Explore my technical projects, engineering
+                practices, and interests in software and systems engineering."
+        />
+        <meta property="og:url" content="https://armummert.github.io/mummert-portfolio/"/>
+        <meta property="og:locale" content="en_US"/>
+
+        <!-- Open Graph Image -->
+
+        <meta property="og:image" content="https://armummert.github.io/mummert-portfolio/public/images/og-image.png"/>
+
+        <meta property="og:image:type" content="image/png"/>
+
+        <meta property="og:image:width" content="1200"/>
+
+        <meta property="og:image:height" content="630"/>
+
+        <meta property="og:image:alt" content="Amy Mummert's software engineering portfolio featuring a
+        navy and teal design, AM monogram, and engineering projects."
+        />
+
+        <!-- Browser Icon -->
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/favicon-16x16.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="96x96"
+            href="/favicon-96x96.png"
+        />
+        <link
+            rel="icon"
+            type="image/svg+xml"
+            sizes="any"
+            href="/favicon.svg"
+        />
+
+        <!-- Apple Devices -->
+
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="/apple-touch-icon.png"
+        />
+        <!-- JSON-LD Structured Data -->
+
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Person",
+                    "@id": "https://armummert.github.io/mummert-portfolio/#person",
+                    "name": "Amy Mummert",
+                    "url": "https://armummert.github.io/mummert-portfolio/",
+                    "jobTitle": "Software & Systems Engineer",
+                    "description": "Software and systems engineering focused on building reliable software, resilient systems, and maintainable architectures.",
+                    "sameAs": [
+                        "https://github.com/ARMummert",
+                        "https://www.linkedin.com/in/amy-mummert/"
+                    ],
+                    "knowsAbout": [
+                        "Software Engineering",
+                        "Systems Engineering",
+                        "System Architecture",
+                        "Software Architecture",
+                        "Full-Stack Development",
+                        "Test-Driven Development",
+                        "Application Programming Interfaces",
+                        "Distributed Systems",
+                        "Database Design",
+                        "Industrial Automation",
+                        "Python",
+                        "TypeScript",
+                        "JavaScript",
+                        "React",
+                        "React Native",
+                        "FastAPI",
+                        "PostgreSQL",
+                        "Docker",
+                        "Git",
+                        "Continuous Integration",
+                        "Continuous Delivery"
+                    ]
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": "https://armummert.github.io/mummert-portfolio/#website",
+                    "url": "https://armummert.github.io/mummert-portfolio/",
+                    "name": "Amy Mummert Portfolio",
+                    "description": "A software and systems engineering portfolio featuring technical projects, engineering practices, and professional interests.",
+                    "inLanguage": "en-US",
+                    "creator": {
+                        "@id": "https://armummert.github.io/mummert-portfolio/#person"
+                    },
+                    "hasPart": {
+                        "@id": "https://armummert.github.io/mummert-portfolio/#profile"
+                    }
+                },
+                {
+                    "@type": "ProfilePage",
+                    "@id": "https://armummert.github.io/mummert-portfolio/#profile",
+                    "url": "https://armummert.github.io/mummert-portfolio/",
+                    "name": "Amy Mummert | Software & Systems Engineer",
+                    "inLanguage": "en-US",
+                    "isPartOf": {
+                        "@id": "https://armummert.github.io/mummert-portfolio/#website"
+                    },
+                    "mainEntity": {
+                        "@id": "https://armummert.github.io/mummert-portfolio/#person"
+                    },
+                    "mentions": [
+                        {
+                            "@id": "https://armummert.github.io/mummert-portfolio/#arcane-archive"
+                        },
+                        {
+                            "@id": "https://armummert.github.io/mummert-portfolio/#oversight-ics"
+                        }
+                    ]
+                },
+                {
+                    "@type": "SoftwareSourceCode",
+                    "@id": "https://armummert.github.io/mummert-portfolio/#arcane-archive",
+                    "name": "Arcane Archive",
+                    "description": "A Magic: The Gathering companion application featuring card discovery, collection management, deck building, and game tracking.",
+                    "programmingLanguage": [
+                        "TypeScript",
+                        "Python"
+                    ],
+                    "keywords": [
+                        "React Native",
+                        "Expo",
+                        "FastAPI",
+                        "PostgreSQL",
+                        "Redis",
+                        "Modular Monolith",
+                        "Test-Driven Development"
+                    ],
+                    "creator": {
+                        "@id": "https://armummert.github.io/mummert-portfolio/#person"
+                    },
+                    "codeRepository": "https://github.com/ARMummert/arcane-archive",
+                    "license": "MIT"
+                },
+                {
+                    "@type": "SoftwareSourceCode",
+                    "@id": "https://armummert.github.io/mummert-portfolio/#oversight-ics",
+                    "name": "Oversight ICS",
+                    "description": "An industrial control systems reliability project focused on predictive failover, telemetry processing, anomaly detection, and intelligent automation.",
+                    "programmingLanguage": [
+                        "Python"
+                    ],
+                    "keywords": [
+                        "Industrial Control Systems",
+                        "Predictive Failover",
+                        "Industrial Automation",
+                        "Agentic AI",
+                        "OPC UA",
+                        "Modbus",
+                        "NATS JetStream",
+                        "Apache Flink",
+                        "TimescaleDB",
+                        "LangGraph"
+                    ],
+                    "creator": {
+                        "@id": "https://armummert.github.io/mummert-portfolio/#person"
+                    }
+                }
+            ]
+        }
+        </script>
+    </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
