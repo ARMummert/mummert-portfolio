@@ -2,17 +2,18 @@ import ProjectCard from '../components/ui/ProjectCard'
 import { projects } from '../data/projects'
 import styles from './Projects.module.css'
 import SectionHeader from '../components/ui/SectionHeader'
+import layout from '../styles/Layout.module.css'
 
 export default function Projects() {
     return (
         <section
             id="projects"
-            className={styles.projects}
+            className={`${layout.section} ${styles.projects}`}
             aria-labelledby="projects-heading"
         >
-            <div className={styles.container}>
+            <div className={layout.container}>
 
-                <div className={styles.container}>
+                <div className={layout.container}>
 
                 <SectionHeader
                     id="projects-heading"
