@@ -5,6 +5,9 @@ import Hero from "./components/layout/Hero.tsx";
 import Projects from "./sections/Projects.tsx";
 import Skills from './sections/Skills'
 import EngineeringPractices from "./sections/EngineeringPractices.tsx";
+import OpenSourceContributions from './sections/OpenSourceContributions'
+import About from "./sections/About.tsx";
+import Contact from "./sections/Contact.tsx";
 
 function App() {
 
@@ -22,6 +25,9 @@ function App() {
         <Projects />
         <Skills />
         <EngineeringPractices />
+        <OpenSourceContributions/>
+        <About />
+        <Contact />
       </main>
       <Footer />
     </>

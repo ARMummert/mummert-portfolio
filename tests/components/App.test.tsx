@@ -31,10 +31,10 @@ describe('App', () => {
 
     expect(
         screen.getByRole('navigation', {
-            name: 'navigation',
+            name: 'Primary navigation',
         })
     ).toBeInTheDocument()
-  })
+})
     it('renders the footer landmark', () => {
     render(<App />)
 
@@ -92,5 +92,19 @@ describe('App', () => {
 
         expect(practicesSection).toBeInTheDocument()
         expect(practicesSection).toHaveAttribute('id', 'practices')
+    })
+    it('renders the open-source contributions section', () => {
+        render(<App />)
+
+        const contributionsSection = screen.getByRole('region', {
+            name: 'Open-Source Contributions',
+        })
+
+        expect(contributionsSection).toBeInTheDocument()
+
+        expect(contributionsSection).toHaveAttribute(
+            'id',
+            'open-source'
+        )
     })
 })

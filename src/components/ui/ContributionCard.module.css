@@ -1,0 +1,29 @@
+/* Contribution Status Variants */
+
+.status[data-status="Investigating"] {
+    color: var(--status-investigating);
+}
+
+.status[data-status="In progress"] {
+    color: var(--status-development);
+}
+
+.status[data-status="Submitted"] {
+    color: var(--status-submitted);
+}
+
+.status[data-status="Under review"] {
+    color: var(--status-review);
+}
+
+.status[data-status="Changes requested"] {
+    color: var(--status-changes-requested);
+}
+
+.status[data-status="Merged"] {
+    color: var(--status-merged);
+}
+
+.status[data-status="Closed"] {
+    color: var(--status-closed);
+}
