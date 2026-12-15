@@ -2,15 +2,17 @@ import TechSKills from '../components/ui/TechSkills'
 import { skillCategories } from '../data/skills'
 import styles from './Skills.module.css'
 import SectionHeader from '../components/ui/SectionHeader'
+import layout from '../styles/Layout.module.css'
 
 export default function Skills() {
     return (
         <section
             id="skills"
-            className={styles.skills}
+            className={`${layout.section} ${styles.skills}`}
             aria-labelledby="skills-heading"
+            tabIndex={-1}
         >
-            <div className={styles.container}>
+            <div className={layout.container}>
 
                 <SectionHeader
                     id="skills-heading"

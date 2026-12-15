@@ -1,20 +1,7 @@
 /* Projects Section */
 
 .projects {
-    width: 100%;
-    padding: var(--section-padding) 0;
-
     background-color: var(--bg-primary);
-}
-
-/* Layout Container */
-
-.container {
-    width: 100%;
-    max-width: var(--container-max-width);
-
-    margin: 0 auto;
-    padding: 0 var(--container-padding);
 }
 
 /* Projects Grid */
@@ -32,19 +19,7 @@
 /* Responsive Layout */
 
 @media (max-width: 768px) {
-    .projects {
-        padding: var(--spacing-3xl) 0;
-    }
-
-    .sectionHeader {
-        margin-bottom: var(--spacing-xl);
-    }
-
     .projectGrid {
-        gap: var(--spacing-lg);
-    }
-
-    .description {
-        font-size: var(--font-size-base);
+        padding: var(--spacing-3xl) 0;
     }
 }

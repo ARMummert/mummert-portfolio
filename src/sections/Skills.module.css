@@ -1,23 +1,9 @@
-/* Technical Skills Section */
-
 .skills {
     width: 100%;
     padding: var(--section-padding) 0;
 
     background-color: var(--bg-secondary);
 }
-
-/* Layout Container */
-
-.container {
-    width: 100%;
-    max-width: var(--container-max-width);
-
-    margin: 0 auto;
-    padding: 0 var(--container-padding);
-}
-
-/* Skills Grid */
 
 .skillGrid {
     display: grid;
@@ -29,27 +15,14 @@
     align-items: stretch;
 }
 
-/* Responsive Layout */
-
 @media (max-width: 768px) {
     .skills {
         padding: var(--spacing-3xl) 0;
     }
-
-    .sectionHeader {
-        margin-bottom: var(--spacing-xl);
-    }
-
-    .description {
-        font-size: var(--font-size-base);
-    }
-
     .skillGrid {
         gap: var(--spacing-md);
     }
 }
-
-/* Skill Group Card */
 
 .skillGroup {
     position: relative;
@@ -75,14 +48,10 @@
         box-shadow var(--transition-normal);
 }
 
-/* Card Hover */
-
 .skillGroup:hover {
     border-color: var(--accent-primary);
     box-shadow: var(--shadow-md);
 }
-
-/* Group Header */
 
 .groupHeader {
     display: flex;
@@ -94,8 +63,6 @@
     border-bottom: 1px solid var(--border);
 }
 
-/* Category Heading */
-
 .heading {
     color: var(--text-primary);
 
@@ -106,7 +73,6 @@
     overflow-wrap: anywhere;
 }
 
-/* Skill List */
 
 .skillList {
     display: flex;
@@ -120,7 +86,6 @@
     list-style: none;
 }
 
-/* Individual Skill */
 
 .skill {
     display: inline-flex;
@@ -144,8 +109,6 @@
     overflow-wrap: anywhere;
 }
 
-/* Responsive Layout */
-
 @media (max-width: 480px) {
     .skillGroup {
         padding: var(--spacing-md);
@@ -156,7 +119,6 @@
     }
 }
 
-/* Reduced Motion Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
     .skillGroup {
